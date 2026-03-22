@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1 class="logo">Kakolee Sith</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+
+        <h2>My Projects</h2>
+
+        <!--PROJECT 1-->
+        <div class="card">
+            <h3>Bidirectional ML Model for the Prediction of SMA Properties</h3>
+            <h4>Brief</h4>
+            <p>
+                This project involves the development of a bidirectional machine learning(ML) framework
+                designed to predict the properties of shape memory alloys(SMAs). SMAs are materials that 
+                return to a predetermined shape above a critical transition temperature, but predicting 
+                this temperature based on chemical composition is traditionally a time-consuming and 
+                expensive experimental process.
+            </p>
+
+            <p>
+                The framework addresses this by mapping the non-linear relationship between chemical 
+                composition and thermal properties. The key outcomes include forward prediction to 
+                accurately predict the transition temperature for unseen alloy compositions as well as 
+                an inverse design using the Bayesian optimization to recommend optimal chemical compositions
+                to achieve specific desired thermal characteristics.
+            </p>
+            
+            <h4>Technologies Used</h4>
+            <ul>
+                <li>Languages and Data: Python, Pandas, NumPy, JSON/Excel/CSV parsing</li>
+                <li>Machine Learning: XGBoost, scikit-learn, Joblib</li>
+                <li>Optimisation and UI: scikit-optimize, Streamlit, Plotly Express</li>
+            </ul>
+        </div>
+
+        <!--PROJECT 2-->
+        <div class="card">
+            <h3>A Bioinformatics Pipeline for AMR Gene Detection in E.Coli Hospital Isolates</h3>
+            <h4>Brief</h4>
+            <p>
+                This project focuses on the development of a bioinformatics pipeline for antimicrobial resistance 
+                gene detection specifically for E.Coli hospital isolates. Traditional diagnostic methods for 
+                AMR are often slow and lack deep genetic insights, making them unutilisable for large scale suveillance.
+            </p>
+
+            <p>
+                By utilising whole genome sequesncing and open source bioinformatics tools, this pipeline identifies and
+                and tracks critical beta lactamase genes that drive resistance to antibiotics. The framework integrates 
+                genomic data with clinical metadat to calculate the yearly prevalence of these genes, providing a faster, 
+                more scalable, and more informatrive alternative to conventional methods.
+            </p>
+            
+            <h4>Technologies Used</h4>
+            <ul>
+                <li>Computational Environment: Windows Subsystem for Linux, VS Code, Conda</li>
+                <li>Bioinformatics Tools: ABRicate, ResFinder database, NCBI dataset</li>
+                <li>Data Analysis and Visualisation: Python, Matplotlib, Jupyter Notebooks</li>
+                <li>Data Sources: NCBI Genome Database and custom metadata</li>
+            </ul>
+        </div>
+
+        <!--PROJECT 3-->
+        <div class="card">
+            <h3>Acid Mine Drainage Treatement System</h3>
+            <h4>Brief</h4>
+            <p>
+                This project focused on developing an intelligent water quality monitoring system to detect 
+                and analyse acid mine drainage, a major environmental concern cause by mining activities. The 
+                system integrates water quality sensors with an ESP32 microcontroller to continuously measure 
+                parameters such as pH and turbidity. The collected sensor data is transmitted to a cloud platform 
+                using IoT technology, allowing real time monitoring and remote access to environmental data.
+            </p>
+
+            <p>
+                Machine learning techniques were explored to analyse patterns in waterquatlity data and identify 
+                abnormal changes. This project aims to support environmental monitoring and improve early detection 
+                of water contamination.
+            </p>
+            
+            <h4>Technologies Used</h4>
+            <ul>
+                <li>Languages and Data: Python, Pandas, NumPy, Data/CSV parsing</li>
+                <li>Machine Learning: scikit-learn, data analysis techniques</li>
+                <li>IoT and Hardware: ESP32 Microcontroller, water quality sensors</li>
+                <li>Cloud and Data Transmission: ThingSpeak Cloud Platform, Wi-Fi Communication</li>
+                <li>Visualisation and Monitoring: ThingSpeak graphs, real time data monitoring </li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Kakolee Sith</p>
+    </footer>
+</body>
+</html>
